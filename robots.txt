@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hassan93300.github.io/boucherie-sodivias/sitemap.xml
